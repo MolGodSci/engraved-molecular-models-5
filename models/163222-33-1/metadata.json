@@ -1,0 +1,11 @@
+{
+  "cas": "163222-33-1",
+  "name": "Ezetimibe",
+  "formula": "C24H21F2NO3",
+  "molgod_url": "https://molgod.org/molecule/163222-33-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25587222",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEzetimibe-3D-molecular-model-engraved-CAS-163222-33-1.stl",
+  "pubchem_cid": 150311,
+  "sha256": "6653215528a30a1f8db6707a9c686bd058221d53a21d88f3d62b44cc32f75a90",
+  "license": "CC-BY-SA-4.0"
+}
