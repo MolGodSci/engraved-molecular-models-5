@@ -1,0 +1,11 @@
+{
+  "cas": "1660-95-3",
+  "name": "Tetraisopropyl methylenediphosphonate",
+  "formula": "C13H30O6P2",
+  "molgod_url": "https://molgod.org/molecule/1660-95-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25591648",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATetraisopropyl_methylenediphosphonate-3D-molecular-model-engraved-CAS-1660-95-3.stl",
+  "pubchem_cid": 74266,
+  "sha256": "879dac3f38e9b40b1ddd1afff448ad78c5d2f2be145ed2bfe4ecdc2a0f40a03f",
+  "license": "CC-BY-SA-4.0"
+}
