@@ -1,0 +1,11 @@
+{
+  "cas": "57-15-8",
+  "name": "Chlorobutanol",
+  "formula": "C4H7Cl3O",
+  "molgod_url": "https://molgod.org/molecule/57-15-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25637788",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AChlorobutanol-3D-molecular-model-engraved-CAS-57-15-8.stl",
+  "pubchem_cid": 5977,
+  "sha256": "3da27a4c70c9686ca64bb93046bb21947a610ea7e4797f7487f7e80825710ea5",
+  "license": "CC-BY-SA-4.0"
+}

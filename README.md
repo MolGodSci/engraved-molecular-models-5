@@ -39,11 +39,12 @@ record. This repository has no DOI of its own; it is a mirror for convenient dow
 Themed collections of the same models are also deposited in research repositories (B2SHARE, OSF); they are linked from the
 project page above.
 
-## Models (3)
+## Models (4)
 
 | Molecule | CAS | Formula | Cite (Zenodo concept DOI) | Wikimedia Commons | MolGod page | PubChem CID |
 |---|---|---|---|---|---|---|
 | [Allyl Phenyl Carbonate](models/16308-68-2/metadata.json) | 16308-68-2 | C10H10O3 | [10.5281/zenodo.25587199](https://doi.org/10.5281/zenodo.25587199) | [Commons](https://commons.wikimedia.org/wiki/File%3AAllyl_Phenyl_Carbonate-3D-molecular-model-engraved-CAS-16308-68-2.stl) | [molgod.org](https://molgod.org/molecule/16308-68-2/) | [11412694](https://pubchem.ncbi.nlm.nih.gov/compound/11412694) |
+| [Chlorobutanol](models/57-15-8/metadata.json) | 57-15-8 | C4H7Cl3O | [10.5281/zenodo.25637788](https://doi.org/10.5281/zenodo.25637788) | [Commons](https://commons.wikimedia.org/wiki/File%3AChlorobutanol-3D-molecular-model-engraved-CAS-57-15-8.stl) | [molgod.org](https://molgod.org/molecule/57-15-8/) | [5977](https://pubchem.ncbi.nlm.nih.gov/compound/5977) |
 | [Ezetimibe](models/163222-33-1/metadata.json) | 163222-33-1 | C24H21F2NO3 | [10.5281/zenodo.25587222](https://doi.org/10.5281/zenodo.25587222) | [Commons](https://commons.wikimedia.org/wiki/File%3AEzetimibe-3D-molecular-model-engraved-CAS-163222-33-1.stl) | [molgod.org](https://molgod.org/molecule/163222-33-1/) | [150311](https://pubchem.ncbi.nlm.nih.gov/compound/150311) |
 | [Tetraisopropyl methylenediphosphonate](models/1660-95-3/metadata.json) | 1660-95-3 | C13H30O6P2 | [10.5281/zenodo.25591648](https://doi.org/10.5281/zenodo.25591648) | [Commons](https://commons.wikimedia.org/wiki/File%3ATetraisopropyl_methylenediphosphonate-3D-molecular-model-engraved-CAS-1660-95-3.stl) | [molgod.org](https://molgod.org/molecule/1660-95-3/) | [74266](https://pubchem.ncbi.nlm.nih.gov/compound/74266) |
 
