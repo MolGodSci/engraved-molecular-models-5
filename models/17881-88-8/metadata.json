@@ -1,0 +1,11 @@
+{
+  "cas": "17881-88-8",
+  "name": "Silane, methoxydimethylphenyl",
+  "formula": "C9H14OSi",
+  "molgod_url": "https://molgod.org/molecule/17881-88-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25703973",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASilane%2C_methoxydimethylphenyl-3D-molecular-model-engraved-CAS-17881-88-8.stl",
+  "pubchem_cid": 140300,
+  "sha256": "40537ad22a418300c6d28f7a5135e1889ec2dc2777fd3fe4fd0a2593492b4f9d",
+  "license": "CC-BY-SA-4.0"
+}

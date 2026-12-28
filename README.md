@@ -39,7 +39,7 @@ record. This repository has no DOI of its own; it is a mirror for convenient dow
 Themed collections of the same models are also deposited in research repositories (B2SHARE, OSF); they are linked from the
 project page above.
 
-## Models (9)
+## Models (10)
 
 | Molecule | CAS | Formula | Cite (Zenodo concept DOI) | Wikimedia Commons | MolGod page | PubChem CID |
 |---|---|---|---|---|---|---|
@@ -50,6 +50,7 @@ project page above.
 | [Chlorobutanol](models/57-15-8/metadata.json) | 57-15-8 | C4H7Cl3O | [10.5281/zenodo.25637788](https://doi.org/10.5281/zenodo.25637788) | [Commons](https://commons.wikimedia.org/wiki/File%3AChlorobutanol-3D-molecular-model-engraved-CAS-57-15-8.stl) | [molgod.org](https://molgod.org/molecule/57-15-8/) | [5977](https://pubchem.ncbi.nlm.nih.gov/compound/5977) |
 | [Ezetimibe](models/163222-33-1/metadata.json) | 163222-33-1 | C24H21F2NO3 | [10.5281/zenodo.25587222](https://doi.org/10.5281/zenodo.25587222) | [Commons](https://commons.wikimedia.org/wiki/File%3AEzetimibe-3D-molecular-model-engraved-CAS-163222-33-1.stl) | [molgod.org](https://molgod.org/molecule/163222-33-1/) | [150311](https://pubchem.ncbi.nlm.nih.gov/compound/150311) |
 | [Methomyl](models/16752-77-5/metadata.json) | 16752-77-5 | C5H10N2O2S | [10.5281/zenodo.25701884](https://doi.org/10.5281/zenodo.25701884) | [Commons](https://commons.wikimedia.org/wiki/File%3AMethomyl-3D-molecular-model-engraved-CAS-16752-77-5.stl) | [molgod.org](https://molgod.org/molecule/16752-77-5/) | [4109](https://pubchem.ncbi.nlm.nih.gov/compound/4109) |
+| [Silane, methoxydimethylphenyl](models/17881-88-8/metadata.json) | 17881-88-8 | C9H14OSi | [10.5281/zenodo.25703973](https://doi.org/10.5281/zenodo.25703973) | [Commons](https://commons.wikimedia.org/wiki/File%3ASilane%2C_methoxydimethylphenyl-3D-molecular-model-engraved-CAS-17881-88-8.stl) | [molgod.org](https://molgod.org/molecule/17881-88-8/) | [140300](https://pubchem.ncbi.nlm.nih.gov/compound/140300) |
 | [Tetraisopropyl methylenediphosphonate](models/1660-95-3/metadata.json) | 1660-95-3 | C13H30O6P2 | [10.5281/zenodo.25591648](https://doi.org/10.5281/zenodo.25591648) | [Commons](https://commons.wikimedia.org/wiki/File%3ATetraisopropyl_methylenediphosphonate-3D-molecular-model-engraved-CAS-1660-95-3.stl) | [molgod.org](https://molgod.org/molecule/1660-95-3/) | [74266](https://pubchem.ncbi.nlm.nih.gov/compound/74266) |
 | [Thiourea dioxide](models/1758-73-2/metadata.json) | 1758-73-2 | CH4N2O2S | [10.5281/zenodo.25703350](https://doi.org/10.5281/zenodo.25703350) | [Commons](https://commons.wikimedia.org/wiki/File%3AThiourea_dioxide-3D-molecular-model-engraved-CAS-1758-73-2.stl) | [molgod.org](https://molgod.org/molecule/1758-73-2/) | [61274](https://pubchem.ncbi.nlm.nih.gov/compound/61274) |
 
