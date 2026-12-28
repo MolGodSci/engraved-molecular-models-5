@@ -39,10 +39,11 @@ record. This repository has no DOI of its own; it is a mirror for convenient dow
 Themed collections of the same models are also deposited in research repositories (B2SHARE, OSF); they are linked from the
 project page above.
 
-## Models (10)
+## Models (11)
 
 | Molecule | CAS | Formula | Cite (Zenodo concept DOI) | Wikimedia Commons | MolGod page | PubChem CID |
 |---|---|---|---|---|---|---|
+| [2-Methyl-2-adamantanol](models/702-98-7/metadata.json) | 702-98-7 | C11H18O | [10.5281/zenodo.25712108](https://doi.org/10.5281/zenodo.25712108) | [Commons](https://commons.wikimedia.org/wiki/File%3A2-Methyl-2-adamantanol-3D-molecular-model-engraved-CAS-702-98-7.stl) | [molgod.org](https://molgod.org/molecule/702-98-7/) | [136545](https://pubchem.ncbi.nlm.nih.gov/compound/136545) |
 | [3-Amino-6-bromopyrazine-2-carbonitrile](models/17231-51-5/metadata.json) | 17231-51-5 | C5H3BrN4 | [10.5281/zenodo.25701994](https://doi.org/10.5281/zenodo.25701994) | [Commons](https://commons.wikimedia.org/wiki/File%3A3-Amino-6-bromopyrazine-2-carbonitrile-3D-molecular-model-engraved-CAS-17231-51-5.stl) | [molgod.org](https://molgod.org/molecule/17231-51-5/) | [11052611](https://pubchem.ncbi.nlm.nih.gov/compound/11052611) |
 | [5-Amino-1-(tetrahydro-pyran-4-yl)-1H-pyrazole-4-carbonitrile](models/1082745-49-0/metadata.json) | 1082745-49-0 | C9H12N4O | [10.5281/zenodo.24679554](https://doi.org/10.5281/zenodo.24679554) | [Commons](https://commons.wikimedia.org/wiki/File%3A5-Amino-1-%28tetrahydro-pyran-4-yl%29-1H-pyrazole-4-carbonitrile-3D-molecular-model-engraved-CAS-1082745-49-0.stl) | [molgod.org](https://molgod.org/molecule/1082745-49-0/) | [42609130](https://pubchem.ncbi.nlm.nih.gov/compound/42609130) |
 | [Allyl Phenyl Carbonate](models/16308-68-2/metadata.json) | 16308-68-2 | C10H10O3 | [10.5281/zenodo.25587199](https://doi.org/10.5281/zenodo.25587199) | [Commons](https://commons.wikimedia.org/wiki/File%3AAllyl_Phenyl_Carbonate-3D-molecular-model-engraved-CAS-16308-68-2.stl) | [molgod.org](https://molgod.org/molecule/16308-68-2/) | [11412694](https://pubchem.ncbi.nlm.nih.gov/compound/11412694) |
