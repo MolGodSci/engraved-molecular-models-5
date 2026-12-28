@@ -1,0 +1,11 @@
+{
+  "cas": "16752-77-5",
+  "name": "Methomyl",
+  "formula": "C5H10N2O2S",
+  "molgod_url": "https://molgod.org/molecule/16752-77-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25701884",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethomyl-3D-molecular-model-engraved-CAS-16752-77-5.stl",
+  "pubchem_cid": 4109,
+  "sha256": "22519ec2294d245fc927bacbc60b78d5fa7257b84f3cf0cf2d022224066f0980",
+  "license": "CC-BY-SA-4.0"
+}

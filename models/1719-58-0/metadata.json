@@ -1,0 +1,11 @@
+{
+  "cas": "1719-58-0",
+  "name": "Chloro(dimethyl)vinylsilane",
+  "formula": "C4H9ClSi",
+  "molgod_url": "https://molgod.org/molecule/1719-58-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25701930",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AChloro%28dimethyl%29vinylsilane-3D-molecular-model-engraved-CAS-1719-58-0.stl",
+  "pubchem_cid": 519368,
+  "sha256": "80625632f53d627289e9c31e89f0d801faff3840f524dd6cfded22b588d92e66",
+  "license": "CC-BY-SA-4.0"
+}
