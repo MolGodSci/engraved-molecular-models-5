@@ -39,17 +39,19 @@ record. This repository has no DOI of its own; it is a mirror for convenient dow
 Themed collections of the same models are also deposited in research repositories (B2SHARE, OSF); they are linked from the
 project page above.
 
-## Models (7)
+## Models (9)
 
 | Molecule | CAS | Formula | Cite (Zenodo concept DOI) | Wikimedia Commons | MolGod page | PubChem CID |
 |---|---|---|---|---|---|---|
 | [3-Amino-6-bromopyrazine-2-carbonitrile](models/17231-51-5/metadata.json) | 17231-51-5 | C5H3BrN4 | [10.5281/zenodo.25701994](https://doi.org/10.5281/zenodo.25701994) | [Commons](https://commons.wikimedia.org/wiki/File%3A3-Amino-6-bromopyrazine-2-carbonitrile-3D-molecular-model-engraved-CAS-17231-51-5.stl) | [molgod.org](https://molgod.org/molecule/17231-51-5/) | [11052611](https://pubchem.ncbi.nlm.nih.gov/compound/11052611) |
+| [5-Amino-1-(tetrahydro-pyran-4-yl)-1H-pyrazole-4-carbonitrile](models/1082745-49-0/metadata.json) | 1082745-49-0 | C9H12N4O | [10.5281/zenodo.24679554](https://doi.org/10.5281/zenodo.24679554) | [Commons](https://commons.wikimedia.org/wiki/File%3A5-Amino-1-%28tetrahydro-pyran-4-yl%29-1H-pyrazole-4-carbonitrile-3D-molecular-model-engraved-CAS-1082745-49-0.stl) | [molgod.org](https://molgod.org/molecule/1082745-49-0/) | [42609130](https://pubchem.ncbi.nlm.nih.gov/compound/42609130) |
 | [Allyl Phenyl Carbonate](models/16308-68-2/metadata.json) | 16308-68-2 | C10H10O3 | [10.5281/zenodo.25587199](https://doi.org/10.5281/zenodo.25587199) | [Commons](https://commons.wikimedia.org/wiki/File%3AAllyl_Phenyl_Carbonate-3D-molecular-model-engraved-CAS-16308-68-2.stl) | [molgod.org](https://molgod.org/molecule/16308-68-2/) | [11412694](https://pubchem.ncbi.nlm.nih.gov/compound/11412694) |
 | [Chloro(dimethyl)vinylsilane](models/1719-58-0/metadata.json) | 1719-58-0 | C4H9ClSi | [10.5281/zenodo.25701930](https://doi.org/10.5281/zenodo.25701930) | [Commons](https://commons.wikimedia.org/wiki/File%3AChloro%28dimethyl%29vinylsilane-3D-molecular-model-engraved-CAS-1719-58-0.stl) | [molgod.org](https://molgod.org/molecule/1719-58-0/) | [519368](https://pubchem.ncbi.nlm.nih.gov/compound/519368) |
 | [Chlorobutanol](models/57-15-8/metadata.json) | 57-15-8 | C4H7Cl3O | [10.5281/zenodo.25637788](https://doi.org/10.5281/zenodo.25637788) | [Commons](https://commons.wikimedia.org/wiki/File%3AChlorobutanol-3D-molecular-model-engraved-CAS-57-15-8.stl) | [molgod.org](https://molgod.org/molecule/57-15-8/) | [5977](https://pubchem.ncbi.nlm.nih.gov/compound/5977) |
 | [Ezetimibe](models/163222-33-1/metadata.json) | 163222-33-1 | C24H21F2NO3 | [10.5281/zenodo.25587222](https://doi.org/10.5281/zenodo.25587222) | [Commons](https://commons.wikimedia.org/wiki/File%3AEzetimibe-3D-molecular-model-engraved-CAS-163222-33-1.stl) | [molgod.org](https://molgod.org/molecule/163222-33-1/) | [150311](https://pubchem.ncbi.nlm.nih.gov/compound/150311) |
 | [Methomyl](models/16752-77-5/metadata.json) | 16752-77-5 | C5H10N2O2S | [10.5281/zenodo.25701884](https://doi.org/10.5281/zenodo.25701884) | [Commons](https://commons.wikimedia.org/wiki/File%3AMethomyl-3D-molecular-model-engraved-CAS-16752-77-5.stl) | [molgod.org](https://molgod.org/molecule/16752-77-5/) | [4109](https://pubchem.ncbi.nlm.nih.gov/compound/4109) |
 | [Tetraisopropyl methylenediphosphonate](models/1660-95-3/metadata.json) | 1660-95-3 | C13H30O6P2 | [10.5281/zenodo.25591648](https://doi.org/10.5281/zenodo.25591648) | [Commons](https://commons.wikimedia.org/wiki/File%3ATetraisopropyl_methylenediphosphonate-3D-molecular-model-engraved-CAS-1660-95-3.stl) | [molgod.org](https://molgod.org/molecule/1660-95-3/) | [74266](https://pubchem.ncbi.nlm.nih.gov/compound/74266) |
+| [Thiourea dioxide](models/1758-73-2/metadata.json) | 1758-73-2 | CH4N2O2S | [10.5281/zenodo.25703350](https://doi.org/10.5281/zenodo.25703350) | [Commons](https://commons.wikimedia.org/wiki/File%3AThiourea_dioxide-3D-molecular-model-engraved-CAS-1758-73-2.stl) | [molgod.org](https://molgod.org/molecule/1758-73-2/) | [61274](https://pubchem.ncbi.nlm.nih.gov/compound/61274) |
 
 ## Source structures
 

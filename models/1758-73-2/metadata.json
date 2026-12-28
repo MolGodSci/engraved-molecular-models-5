@@ -1,0 +1,11 @@
+{
+  "cas": "1758-73-2",
+  "name": "Thiourea dioxide",
+  "formula": "CH4N2O2S",
+  "molgod_url": "https://molgod.org/molecule/1758-73-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25703350",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AThiourea_dioxide-3D-molecular-model-engraved-CAS-1758-73-2.stl",
+  "pubchem_cid": 61274,
+  "sha256": "ea77714c09da7f10a67f381c8431c0c66f9c4cc38371cfbc0f244b2ee8bb0bef",
+  "license": "CC-BY-SA-4.0"
+}
