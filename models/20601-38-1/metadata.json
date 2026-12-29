@@ -1,0 +1,11 @@
+{
+  "cas": "20601-38-1",
+  "name": "(1,1'-Bicyclohexyl)-4,4'-diol",
+  "formula": "C12H22O2",
+  "molgod_url": "https://molgod.org/molecule/20601-38-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25740269",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A%281%2C1%27-Bicyclohexyl%29-4%2C4%27-diol-3D-molecular-model-engraved-CAS-20601-38-1.stl",
+  "pubchem_cid": 88608,
+  "sha256": "de9898042c2375db883e817fda801e9007d62bbd2dfbbe5e6bd4c6c4ac88d468",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "19462-98-7",
+  "name": "5,6-Dichloro-1H-benzimidazole-2-thiol",
+  "formula": "C7H4Cl2N2S",
+  "molgod_url": "https://molgod.org/molecule/19462-98-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25737857",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A5%2C6-Dichloro-1H-benzimidazole-2-thiol-3D-molecular-model-engraved-CAS-19462-98-7.stl",
+  "pubchem_cid": 2774259,
+  "sha256": "c74898225d8f09c0e3f741a2c726bd11a6c6805c17531d414ca1699310c6d89c",
+  "license": "CC-BY-SA-4.0"
+}
