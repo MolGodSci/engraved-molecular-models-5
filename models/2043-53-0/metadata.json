@@ -1,0 +1,11 @@
+{
+  "cas": "2043-53-0",
+  "name": "Decane, 1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-10-iodo",
+  "formula": "C10H4F17I",
+  "molgod_url": "https://molgod.org/molecule/2043-53-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25740208",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADecane%2C_1%2C1%2C1%2C2%2C2%2C3%2C3%2C4%2C4%2C5%2C5%2C6%2C6%2C7%2C7%2C8%2C8-heptadecafluoro-10-iodo-3D-molecular-model-engraved-CAS-2043-53-0.stl",
+  "pubchem_cid": 74885,
+  "sha256": "40626225737c56accc512c647c43f8fcbc40d2f94326a043c50668b9768835ad",
+  "license": "CC-BY-SA-4.0"
+}
