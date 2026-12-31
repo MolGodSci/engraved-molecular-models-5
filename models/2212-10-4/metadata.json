@@ -1,0 +1,11 @@
+{
+  "cas": "2212-10-4",
+  "name": "Silane, (chloromethyl)diethoxymethyl",
+  "formula": "C6H15ClO2Si",
+  "molgod_url": "https://molgod.org/molecule/2212-10-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25783934",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASilane%2C_%28chloromethyl%29diethoxymethyl-3D-molecular-model-engraved-CAS-2212-10-4.stl",
+  "pubchem_cid": 16650,
+  "sha256": "2235d0a8b5259dd1ba4dcb5d6dd3e414f8e17f189ca3a12ed47bf688361ec088",
+  "license": "CC-BY-SA-4.0"
+}
