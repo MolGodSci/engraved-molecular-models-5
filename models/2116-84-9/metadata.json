@@ -1,0 +1,11 @@
+{
+  "cas": "2116-84-9",
+  "name": "1,1,1,5,5,5-Hexamethyl-3-phenyl-3-(trimethylsilyloxy)trisiloxane",
+  "formula": "C15H32O3Si4",
+  "molgod_url": "https://molgod.org/molecule/2116-84-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25783709",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C1%2C1%2C5%2C5%2C5-Hexamethyl-3-phenyl-3-%28trimethylsilyloxy%29trisiloxane-3D-molecular-model-engraved-CAS-2116-84-9.stl",
+  "pubchem_cid": 62427,
+  "sha256": "a9a461ed73dc6991810cdd16b58ef8ac7771922ccb6004708baf5b70958a4298",
+  "license": "CC-BY-SA-4.0"
+}
