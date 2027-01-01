@@ -1,0 +1,11 @@
+{
+  "cas": "23605-74-5",
+  "name": "Hexanediaminetetra(methylenephosphonic acid)",
+  "formula": "C10H28N2O12P4",
+  "molgod_url": "https://molgod.org/molecule/23605-74-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25862072",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AHexanediaminetetra%28methylenephosphonic_acid%29-3D-molecular-model-engraved-CAS-23605-74-5.stl",
+  "pubchem_cid": 90209,
+  "sha256": "b87b376492b576674bcc616b3c47fb1beb8c45e63daed1b0c90ec57a8dbd3fc4",
+  "license": "CC-BY-SA-4.0"
+}
