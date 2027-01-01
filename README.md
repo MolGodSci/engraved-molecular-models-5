@@ -39,12 +39,13 @@ record. This repository has no DOI of its own; it is a mirror for convenient dow
 Themed collections of the same models are also deposited in research repositories (B2SHARE, OSF); they are linked from the
 project page above.
 
-## Models (23)
+## Models (24)
 
 | Molecule | CAS | Formula | Cite (Zenodo concept DOI) | Wikimedia Commons | MolGod page | PubChem CID |
 |---|---|---|---|---|---|---|
 | [(1,1'-Bicyclohexyl)-4,4'-diol](models/20601-38-1/metadata.json) | 20601-38-1 | C12H22O2 | [10.5281/zenodo.25740269](https://doi.org/10.5281/zenodo.25740269) | [Commons](https://commons.wikimedia.org/wiki/File%3A%281%2C1%27-Bicyclohexyl%29-4%2C4%27-diol-3D-molecular-model-engraved-CAS-20601-38-1.stl) | [molgod.org](https://molgod.org/molecule/20601-38-1/) | [88608](https://pubchem.ncbi.nlm.nih.gov/compound/88608) |
 | [1,1,1,5,5,5-Hexamethyl-3-phenyl-3-(trimethylsilyloxy)trisiloxane](models/2116-84-9/metadata.json) | 2116-84-9 | C15H32O3Si4 | [10.5281/zenodo.25783709](https://doi.org/10.5281/zenodo.25783709) | [Commons](https://commons.wikimedia.org/wiki/File%3A1%2C1%2C1%2C5%2C5%2C5-Hexamethyl-3-phenyl-3-%28trimethylsilyloxy%29trisiloxane-3D-molecular-model-engraved-CAS-2116-84-9.stl) | [molgod.org](https://molgod.org/molecule/2116-84-9/) | [62427](https://pubchem.ncbi.nlm.nih.gov/compound/62427) |
+| [1,1,1-Trimethoxypropane](models/24823-81-2/metadata.json) | 24823-81-2 | C6H14O3 | [10.5281/zenodo.25868013](https://doi.org/10.5281/zenodo.25868013) | [Commons](https://commons.wikimedia.org/wiki/File%3A1%2C1%2C1-Trimethoxypropane-3D-molecular-model-engraved-CAS-24823-81-2.stl) | [molgod.org](https://molgod.org/molecule/24823-81-2/) | [141145](https://pubchem.ncbi.nlm.nih.gov/compound/141145) |
 | [2,4,5-Trifluorophenylacetic acid](models/209995-38-0/metadata.json) | 209995-38-0 | C8H5F3O2 | [10.5281/zenodo.25783553](https://doi.org/10.5281/zenodo.25783553) | [Commons](https://commons.wikimedia.org/wiki/File%3A2%2C4%2C5-Trifluorophenylacetic_acid-3D-molecular-model-engraved-CAS-209995-38-0.stl) | [molgod.org](https://molgod.org/molecule/209995-38-0/) | [2777950](https://pubchem.ncbi.nlm.nih.gov/compound/2777950) |
 | [2-Methyl-2-adamantanol](models/702-98-7/metadata.json) | 702-98-7 | C11H18O | [10.5281/zenodo.25712108](https://doi.org/10.5281/zenodo.25712108) | [Commons](https://commons.wikimedia.org/wiki/File%3A2-Methyl-2-adamantanol-3D-molecular-model-engraved-CAS-702-98-7.stl) | [molgod.org](https://molgod.org/molecule/702-98-7/) | [136545](https://pubchem.ncbi.nlm.nih.gov/compound/136545) |
 | [3-Amino-6-bromopyrazine-2-carbonitrile](models/17231-51-5/metadata.json) | 17231-51-5 | C5H3BrN4 | [10.5281/zenodo.25701994](https://doi.org/10.5281/zenodo.25701994) | [Commons](https://commons.wikimedia.org/wiki/File%3A3-Amino-6-bromopyrazine-2-carbonitrile-3D-molecular-model-engraved-CAS-17231-51-5.stl) | [molgod.org](https://molgod.org/molecule/17231-51-5/) | [11052611](https://pubchem.ncbi.nlm.nih.gov/compound/11052611) |

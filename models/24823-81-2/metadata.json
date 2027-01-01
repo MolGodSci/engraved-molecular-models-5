@@ -1,0 +1,11 @@
+{
+  "cas": "24823-81-2",
+  "name": "1,1,1-Trimethoxypropane",
+  "formula": "C6H14O3",
+  "molgod_url": "https://molgod.org/molecule/24823-81-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25868013",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C1%2C1-Trimethoxypropane-3D-molecular-model-engraved-CAS-24823-81-2.stl",
+  "pubchem_cid": 141145,
+  "sha256": "ec6a1984682f3f38dc79fb47be30751889143b1c16c3cf3cbacfa5a8427d9cbc",
+  "license": "CC-BY-SA-4.0"
+}
