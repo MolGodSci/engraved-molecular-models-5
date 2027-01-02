@@ -1,0 +1,11 @@
+{
+  "cas": "2806-84-0",
+  "name": "Propanal, 3-methoxy",
+  "formula": "C4H8O2",
+  "molgod_url": "https://molgod.org/molecule/2806-84-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25890385",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APropanal%2C_3-methoxy-3D-molecular-model-engraved-CAS-2806-84-0.stl",
+  "pubchem_cid": 137720,
+  "sha256": "12d67da8459a602f0f977dea5745c787ccbc2edc5ea6a48210e65d020b42d5d8",
+  "license": "CC-BY-SA-4.0"
+}
